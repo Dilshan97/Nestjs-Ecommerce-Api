@@ -101,8 +101,4 @@ pids
 
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
-config.bat
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
 .gitignore
